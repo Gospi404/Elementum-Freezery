@@ -3,7 +3,7 @@
 In this mod, you will see my interpretation of the winter drop 26.4.
 
 ### **Video Trailer:**
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/dkop8mAEgnI" title="Проигрыватель YouTube" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+https://www.youtube-nocookie.com/embed/dkop8mAEgnI
 
 ## New type of wood:
 Fir(planks, stairs, slab, boats, signs...)
