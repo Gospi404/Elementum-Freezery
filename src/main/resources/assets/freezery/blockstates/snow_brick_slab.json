@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "freezery:block/snow_brick_slab"
+    },
+    "type=top": {
+      "model": "freezery:block/snow_brick_slab_top"
+    },
+    "type=double": {
+      "model": "freezery:block/snow_brick_slab_full"
+    }
+  }
+}

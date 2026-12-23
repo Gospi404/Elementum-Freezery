@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "freezery:block/fir_pressure_plate"
+    },
+    "powered=true": {
+      "model": "freezery:block/fir_pressure_plate_down"
+    }
+  }
+}
