@@ -1,0 +1,7 @@
+{
+  "parent": "block/button_pressed",
+  "textures": {
+    "texture": "freezery:block/fir_planks",
+    "particle": "freezery:block/fir_planks"
+  }
+}

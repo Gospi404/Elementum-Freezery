@@ -1,0 +1,9 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "particle": "freezery:block/fir_planks",
+    "bottom": "freezery:block/fir_planks",
+    "top": "freezery:block/fir_planks",
+    "side": "freezery:block/fir_planks"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "block/template_fence_gate_wall",
+  "textures": {
+    "texture": "freezery:block/fir_planks",
+    "particle": "freezery:block/fir_planks"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "block/wall_inventory",
+  "textures": {
+    "wall": "freezery:block/packed_ice_bricks",
+    "particle": "freezery:block/packed_ice_bricks"
+  }
+}

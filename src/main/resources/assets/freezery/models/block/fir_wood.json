@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "freezery:block/fir_log",
+    "particle": "freezery:block/fir_log"
+  }
+}

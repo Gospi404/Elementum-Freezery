@@ -1,0 +1,7 @@
+{
+  "parent": "block/template_orientable_trapdoor_bottom",
+  "textures": {
+    "texture": "freezery:block/fir_trapdoor",
+    "particle": "freezery:block/fir_trapdoor"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "block/door_top_right",
+  "textures": {
+    "particle": "freezery:block/fir_door_bottom",
+    "bottom": "freezery:block/fir_door_bottom",
+    "top": "freezery:block/fir_door_top"
+  }
+}

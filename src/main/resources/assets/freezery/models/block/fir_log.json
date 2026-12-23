@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "freezery:block/fir_log_top",
+    "up": "freezery:block/fir_log_top",
+    "north": "freezery:block/fir_log",
+    "east": "freezery:block/fir_log",
+    "south": "freezery:block/fir_log",
+    "west": "freezery:block/fir_log",
+    "particle": "freezery:block/fir_log"
+  }
+}

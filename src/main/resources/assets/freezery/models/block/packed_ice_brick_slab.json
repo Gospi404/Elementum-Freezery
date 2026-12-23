@@ -1,0 +1,9 @@
+{
+  "parent": "block/slab",
+  "textures": {
+    "particle": "freezery:block/packed_ice_bricks",
+    "bottom": "freezery:block/packed_ice_bricks",
+    "top": "freezery:block/packed_ice_bricks",
+    "side": "freezery:block/packed_ice_bricks"
+  }
+}
