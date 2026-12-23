@@ -1,0 +1,169 @@
+{
+  "packed_ice_place": {
+    "subtitle": "subtitles.packed_ice_place",
+    "sounds": [
+      {
+        "name": "freezery:packed_ice_place1",
+        "stream": false
+      },
+      {
+        "name": "freezery:packed_ice_place2",
+        "stream": false
+      },
+      {
+        "name": "freezery:packed_ice_place3",
+        "stream": false
+      },
+      {
+        "name": "freezery:packed_ice_place4",
+        "stream": false
+      },
+      {
+        "name": "freezery:packed_ice_place5",
+        "stream": false
+      },
+      {
+        "name": "freezery:packed_ice_place6",
+        "stream": false
+      }
+    ]
+  },
+  "packed_ice_hit": {
+    "subtitle": "subtitles.packed_ice_hit",
+    "sounds": [
+      {
+        "name": "freezery:packed_ice_hit6",
+        "stream": false
+      },
+      {
+        "name": "freezery:packed_ice_hit5",
+        "stream": false
+      },
+      {
+        "name": "freezery:packed_ice_hit4",
+        "stream": false
+      },
+      {
+        "name": "freezery:packed_ice_hit3",
+        "stream": false
+      },
+      {
+        "name": "freezery:packed_ice_hit2",
+        "stream": false
+      },
+      {
+        "name": "freezery:packed_ice_hit1",
+        "stream": false
+      }
+    ]
+  },
+  "packed_ice_step": {
+    "subtitle": "subtitles.packed_ice_step",
+    "sounds": [
+      {
+        "name": "freezery:packed_ice_step6",
+        "stream": false
+      },
+      {
+        "name": "freezery:packed_ice_step5",
+        "stream": false
+      },
+      {
+        "name": "freezery:packed_ice_step4",
+        "stream": false
+      },
+      {
+        "name": "freezery:packed_ice_step3",
+        "stream": false
+      },
+      {
+        "name": "freezery:packed_ice_step2",
+        "stream": false
+      },
+      {
+        "name": "freezery:packed_ice_step1",
+        "stream": false
+      }
+    ]
+  },
+  "iceologer_hurt": {
+    "subtitle": "subtitles.iceologer_hurt",
+    "sounds": [
+      {
+        "name": "freezery:hurt3",
+        "stream": false
+      },
+      {
+        "name": "freezery:hurt2",
+        "stream": false
+      },
+      {
+        "name": "freezery:hurt1",
+        "stream": false
+      }
+    ]
+  },
+  "iceologer_death": {
+    "subtitle": "subtitles.iceologer_death",
+    "sounds": [
+      {
+        "name": "freezery:death3",
+        "stream": false
+      },
+      {
+        "name": "freezery:death2",
+        "stream": false
+      },
+      {
+        "name": "freezery:death1",
+        "stream": false
+      }
+    ]
+  },
+  "iceologer_ambient": {
+    "subtitle": "subtitles.iceologer_ambient",
+    "sounds": [
+      {
+        "name": "freezery:ambient3",
+        "stream": false
+      },
+      {
+        "name": "freezery:ambient2",
+        "stream": false
+      },
+      {
+        "name": "freezery:ambient1",
+        "stream": false
+      }
+    ]
+  },
+  "packed_ice_break": {
+    "subtitle": "subtitles.packed_ice_break",
+    "sounds": [
+      {
+        "name": "freezery:packed_ice_break6",
+        "stream": false
+      },
+      {
+        "name": "freezery:packed_ice_break5",
+        "stream": false
+      },
+      {
+        "name": "freezery:packed_ice_break4",
+        "stream": false
+      },
+      {
+        "name": "freezery:packed_ice_break3",
+        "stream": false
+      },
+      {
+        "name": "freezery:packed_ice_break2",
+        "stream": false
+      },
+      {
+        "name": "freezery:packed_ice_break1",
+        "stream": false
+      }
+    ]
+  }
+}
