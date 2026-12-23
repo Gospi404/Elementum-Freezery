@@ -1,0 +1,22 @@
+{
+  "replace": false,
+  "values": [
+    "freezery:fir_sign",
+    "freezery:fir_slab",
+    "freezery:fir_wall_hanging_sign",
+    "freezery:fir_trapdoor",
+    "freezery:fir_stairs",
+    "freezery:fir_log",
+    "freezery:stripped_fir_log",
+    "freezery:fir_door",
+    "freezery:fir_button",
+    "freezery:fir_fence_gate",
+    "freezery:fir_wood",
+    "freezery:fir_hanging_sign",
+    "freezery:fir_pressure_plate",
+    "freezery:fir_wall_sign",
+    "freezery:stripped_fir_wood",
+    "freezery:fir_fence",
+    "freezery:fir_planks"
+  ]
+}

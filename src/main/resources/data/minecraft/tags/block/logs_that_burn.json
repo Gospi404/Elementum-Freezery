@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#freezery:fir_logs",
+      "required": false
+    }
+  ]
+}

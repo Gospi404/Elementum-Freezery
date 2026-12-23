@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "freezery:fir_wood",
+    "freezery:fir_log",
+    "freezery:stripped_fir_log",
+    "freezery:stripped_fir_wood"
+  ]
+}

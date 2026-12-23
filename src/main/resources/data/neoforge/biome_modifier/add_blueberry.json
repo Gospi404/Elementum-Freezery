@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": ["minecraft:snowy_taiga", "minecraft:snowy_plains", "minecraft:grove"],
+  "features": "freezery:blueberry_patch",
+  "step": "vegetal_decoration"
+}

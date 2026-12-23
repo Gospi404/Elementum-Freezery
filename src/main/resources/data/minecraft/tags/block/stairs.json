@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "freezery:packed_ice_brick_stairs",
+    "freezery:fir_stairs",
+    "freezery:snow_brick_stairs"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "freezery:packed_ice_brick_slab",
+    "freezery:packed_ice_brick_wall",
+    "freezery:chiseled_packed_ice",
+    "freezery:packed_ice_bricks",
+    "freezery:packed_ice_brick_stairs"
+  ]
+}
