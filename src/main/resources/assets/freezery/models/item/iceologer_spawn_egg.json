@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "freezery:item/iceologer_spawn_egg"
+  }
+}
