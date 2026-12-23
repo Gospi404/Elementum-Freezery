@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 4,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:SnowBricks"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:SnowBricks",
+      "",
+      "",
+      "CUSTOM:SnowBricks",
+      "CUSTOM:SnowBricks",
+      "",
+      "CUSTOM:SnowBricks",
+      "CUSTOM:SnowBricks",
+      "CUSTOM:SnowBricks"
+    ],
+    "recipeReturnStack": "CUSTOM:SnowBrickStairs",
+    "name": "snow_brick_stairs_recipe",
+    "namespace": "mod"
+  }
+}

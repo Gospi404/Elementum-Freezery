@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 3,
+    "group": "bark",
+    "unlockingItems": [
+      "CUSTOM:StrippedFirLog"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:StrippedFirLog",
+      "CUSTOM:StrippedFirLog",
+      "",
+      "CUSTOM:StrippedFirLog",
+      "CUSTOM:StrippedFirLog",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:StrippedFirWood",
+    "name": "stripped_fir_wood_recipe",
+    "namespace": "mod"
+  }
+}

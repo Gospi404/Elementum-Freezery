@@ -1,0 +1,15 @@
+{
+  "_fv": 89,
+  "_type": "specialentity",
+  "definition": {
+    "entityType": "Boat",
+    "name": "Fir Boat",
+    "rarity": "COMMON",
+    "creativeTabs": [
+      "TOOLS",
+      "CUSTOM:ElemetumFreezery"
+    ],
+    "entityTexture": "fir_boat",
+    "itemTexture": "fir_boat"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "_fv": 89,
+  "_type": "specialentity",
+  "definition": {
+    "entityType": "ChestBoat",
+    "name": "Fir Boat with Chest",
+    "rarity": "COMMON",
+    "creativeTabs": [
+      "TOOLS",
+      "CUSTOM:ElemetumFreezery"
+    ],
+    "entityTexture": "fir_chest_boat",
+    "itemTexture": "fir_chest_boat"
+  }
+}

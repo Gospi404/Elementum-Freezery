@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 4,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.PACKED_ICE"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "Blocks.PACKED_ICE",
+      "Blocks.PACKED_ICE",
+      "",
+      "Blocks.PACKED_ICE",
+      "Blocks.PACKED_ICE",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:PackedIceBricks",
+    "name": "packed_ice_bricks_recipe",
+    "namespace": "mod"
+  }
+}
