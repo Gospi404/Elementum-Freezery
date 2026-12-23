@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "wooden_button",
+  "category": "redstone",
+  "ingredients": [
+    "freezery:fir_planks"
+  ],
+  "result": {
+    "id": "freezery:fir_button",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "boat",
+  "category": "misc",
+  "pattern": [
+    "a a",
+    "aaa"
+  ],
+  "key": {
+    "a": "freezery:fir_planks"
+  },
+  "result": {
+    "id": "freezery:fir_boat",
+    "count": 1
+  }
+}

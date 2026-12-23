@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "chest_boat",
+  "category": "misc",
+  "ingredients": [
+    "freezery:fir_boat",
+    "minecraft:chest"
+  ],
+  "result": {
+    "id": "freezery:fir_chest_boat",
+    "count": 1
+  }
+}

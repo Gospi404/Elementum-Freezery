@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa"
+  ],
+  "key": {
+    "a": "freezery:snow_bricks"
+  },
+  "result": {
+    "id": "freezery:snow_brick_slab",
+    "count": 6
+  }
+}

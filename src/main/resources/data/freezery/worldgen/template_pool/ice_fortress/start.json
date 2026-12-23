@@ -1,0 +1,14 @@
+{
+  "fallback": "freezery:ice_fortress/plug",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "freezery:ice_fortress/keep",
+        "processors": "minecraft:empty",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

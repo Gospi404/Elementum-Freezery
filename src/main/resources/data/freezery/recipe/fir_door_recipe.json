@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "wooden_door",
+  "category": "redstone",
+  "pattern": [
+    "aa",
+    "aa",
+    "aa"
+  ],
+  "key": {
+    "a": "freezery:fir_planks"
+  },
+  "result": {
+    "id": "freezery:fir_door",
+    "count": 3
+  }
+}
